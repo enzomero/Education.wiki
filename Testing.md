@@ -1,0 +1,1 @@
+![](https://docs.microsoft.com/en-us/vsts/load-test/_img/performance-testing/ic838830.png)
