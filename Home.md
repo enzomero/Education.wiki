@@ -1,3 +1,4 @@
+![](https://78.media.tumblr.com/828ddbb88a144946953472b52ece381f/tumblr_o3ddxlRLvV1sf5d2go1_1280.jpg)
 Welcome to the Education wiki!
 
 If you have good mud and free time, you can help me to achieve it!
